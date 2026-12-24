@@ -1,0 +1,19 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+pydantic-settings
+
+# PDF processing
+PyMuPDF
+
+# LLM and embeddings
+google-genai
+
+# Vector database
+chromadb
+
+# Utilities
+numpy
